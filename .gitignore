@@ -1,0 +1,17 @@
+# --- Build output (CMake) ---
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# --- VS Code ---
+.vscode/
+
+# --- Compiled artifacts ---
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
